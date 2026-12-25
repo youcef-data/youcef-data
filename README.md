@@ -1,4 +1,4 @@
-# Hi there, I'm Souhill! 👋 / Salut, moi c'est Souhill !
+# Hi there, I'm Youcef! 👋 / Salut, moi c'est Youcef !
 
 **Economics & Data Analytics Student @ University of Ottawa (uOttawa) 🇨🇦**  
 *Étudiant en sciences économiques et analyse de données à l'Université d'Ottawa*  
