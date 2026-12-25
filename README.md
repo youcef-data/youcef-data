@@ -2,12 +2,12 @@
 
 **Economics & Data Analytics Student @ University of Ottawa (uOttawa) 🇨🇦**  
 *Étudiant en sciences économiques et analyse de données à l'Université d'Ottawa*  
-Passionate about **Applied AI**, **Econometrics**, **Data Science**, and building practical bilingual (EN/FR) tools.
+Passionate about, **computer engenering** **Applied AI**, **Econometrics**, **Data Science**, and building practical bilingual (EN/FR) tools.
 
 ---
 
 ### 🧑‍💻 About Me / À propos
-- 🎓 **Education:** B.Sc. / B.A. in **Economics & Data Analytics** at **uOttawa** (Ottawa, Canada)
+- 🎓 **Education:** B.Sc. / B.A. in **Computer engenering & Economics & Data Analytics** at **uOttawa** (Ottawa, Canada)
 - 🤖 **Focus:** Applied AI, NLP, Machine Learning, Macroeconomic Modeling & Data Visualization
 - 🌍 **Languages:** Bilingual — **Français & English**
 - 🚀 **Goal:** Learning software engineering best practices and shipping concrete, well-tested data projects
