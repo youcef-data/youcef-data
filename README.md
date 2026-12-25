@@ -30,9 +30,9 @@ Passionate about, **computer engenering** **Applied AI**, **Econometrics**, **Da
 
 | Project | Description | Tech |
 |---|---|---|
-| 📊 [**canada-econ-dashboard**](https://github.com/Souhill/canada-econ-dashboard) | Bilingual (EN/FR) interactive dashboard analyzing Canadian & Ottawa-Gatineau CPI inflation, BoC policy rates, Taylor Rule, and OLS Phillips Curve. | Python, Streamlit, Plotly, Pandas |
-| 🧠 [**ai-econ-brief**](https://github.com/Souhill/ai-econ-brief) | Bilingual AI/NLP tool that summarizes economic reports, extracts quantitative metrics (%, bps, $), and scores central-bank stance (Hawkish/Dovish). Works offline + optional LLM API. | Python, NLP, TF-IDF, Streamlit, LLMs |
-| 🏠 [**ottawa-housing-forecast**](https://github.com/Souhill/ottawa-housing-forecast) | End-to-end data cleaning, hedonic feature engineering, and ML forecasting pipeline comparing Ridge, Random Forest & Gradient Boosting for Ottawa neighborhoods. | Python, scikit-learn, Pandas, Matplotlib |
+| 📊 [**canada-econ-dashboard**](https://github.com/youcef-data/canada-econ-dashboard) | Bilingual (EN/FR) interactive dashboard analyzing Canadian & Ottawa-Gatineau CPI inflation, BoC policy rates, Taylor Rule, and OLS Phillips Curve. | Python, Streamlit, Plotly, Pandas |
+| 🧠 [**ai-econ-brief**](https://github.com/youcef-data/ai-econ-brief) | Bilingual AI/NLP tool that summarizes economic reports, extracts quantitative metrics (%, bps, $), and scores central-bank stance (Hawkish/Dovish). Works offline + optional LLM API. | Python, NLP, TF-IDF, Streamlit, LLMs |
+| 🏠 [**ottawa-housing-forecast**](https://github.com/youcef-data/ottawa-housing-forecast) | End-to-end data cleaning, hedonic feature engineering, and ML forecasting pipeline comparing Ridge, Random Forest & Gradient Boosting for Ottawa neighborhoods. | Python, scikit-learn, Pandas, Matplotlib |
 
 ---
 
